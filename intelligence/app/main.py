@@ -33,6 +33,8 @@ def _mark_interrupted_work() -> None:
     'running' at startup was interrupted: say so instead of spinning forever."""
     from sqlalchemy import text
 
+import utils.transport
+import utils.session
     note = "Interrupted by a service restart. Run it again."
     try:
         with engine.begin() as conn:
