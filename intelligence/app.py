@@ -9,6 +9,8 @@ from discovery.tiling import find_companies_tiled, hex_grid_centers
 from map_builder import build_map
 from discovery.places_api import MAX_RADIUS_M
 
+import utils.transport
+import utils.session
 SUB_RADIUS_M = 3000  # fixed base sub-circle radius — depth-0 only, no auto-subdivision
 
 st.set_page_config(page_title="Warehouse Radius — Nearby Companies", layout="wide")
